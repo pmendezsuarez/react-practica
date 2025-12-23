@@ -1,0 +1,42 @@
+/* Navigation component styles */
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.add-task-button {
+  background-color: #27ae60;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.add-task-button:hover {
+  background-color: #219a52;
+}
+
+.filter-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-link {
+  color: #3498db;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.filter-link:hover {
+  background-color: #ecf0f1;
+  color: #2980b9;
+}
